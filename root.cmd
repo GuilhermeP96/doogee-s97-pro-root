@@ -17,14 +17,16 @@ if %errorlevel% NEQ 0 (
 
 cd /d "%~dp0"
 
-rem -- Fase: 1o argumento (all^|deps^|unlock^|flash^|verify^|restore^|patch). Padrao: all --
+rem -- Fase: 1o argumento. Padrao: all (=deps -> factory -> verify) --
+rem    all|deps|factory|factory-stock|verify|restore|patch|unlock|flash
 set "PHASE=%~1"
 if "%PHASE%"=="" set "PHASE=all"
 
 echo.
 echo ============================================================
-echo  Doogee S97 Pro - Root autonomo (ADB/Fastboot + Magisk)
+echo  Doogee S97 Pro - Rom de fabrica + Root (mtkclient/BROM)
 echo  Fase: %PHASE%
+echo  (caminho fastboot legado: phases 'unlock' e 'flash')
 echo ============================================================
 echo.
 

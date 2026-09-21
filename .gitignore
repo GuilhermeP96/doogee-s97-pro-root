@@ -13,6 +13,7 @@ UsbDk_x64.msi
 *.img
 S7S88A7*/
 DOOGEE*/
+S97 Pro/
 
 # Pacote de driver MTK extraido (a pasta drivers/ enxuta vai versionada)
 MTK Usb Driver*/
